@@ -1,0 +1,1027 @@
+{
+  "version": 20,
+  "generatedAt": "2026-12-13T16:50:21+00:00",
+  "source": "DevEnv-Services scratch/cache/metadata.json (official download URLs)",
+  "entries": [
+    {
+      "id": "nginx",
+      "name": "Nginx",
+      "versions": [
+        {
+          "version": "1.31.11",
+          "label": "Nginx 1.31.11",
+          "url": "https://nginx.org/download/nginx-1.31.11.zip",
+          "sizeBytes": 2798452,
+          "archiveExt": "zip",
+          "sha256": "1913c83d49159b2624106da6337095d34d835056ce585b91dd3aa76178f16538"
+        },
+        {
+          "version": "1.30.9",
+          "label": "Nginx 1.30.9",
+          "url": "https://nginx.org/download/nginx-1.30.9.zip",
+          "sizeBytes": 2777101,
+          "archiveExt": "zip",
+          "sha256": "db2abd0f1a9fcee92a07ecaeb929a721fe40efe1171ea8cecb3317297791559a"
+        },
+        {
+          "version": "1.28.3",
+          "label": "Nginx 1.28.3",
+          "url": "https://nginx.org/download/nginx-1.28.3.zip",
+          "sizeBytes": 2743427,
+          "archiveExt": "zip",
+          "sha256": "aad7bf75d669ece7671688bfdf35f1093d6a30d2e62469405f4d55d8d82d5fd3"
+        },
+        {
+          "version": "1.26.3",
+          "label": "Nginx 1.26.3",
+          "url": "https://nginx.org/download/nginx-1.26.3.zip",
+          "sizeBytes": 2095246,
+          "archiveExt": "zip",
+          "sha256": "39ca13277b361910f9e463a7e958e11566f7ede8a6f0df08a21b659ca92f3662"
+        },
+        {
+          "version": "1.24.0",
+          "label": "Nginx 1.24.0",
+          "url": "https://nginx.org/download/nginx-1.24.0.zip",
+          "sizeBytes": 1759722,
+          "archiveExt": "zip",
+          "sha256": "69a36bfd2a61d7a736fafd392708bd0fb6cf15d741f8028fe6d8bb5ebd670eb9"
+        }
+      ]
+    },
+    {
+      "id": "caddy",
+      "name": "Caddy",
+      "versions": [
+        {
+          "version": "2.11.9",
+          "label": "Caddy 2.11.9",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_amd64.zip",
+          "sizeBytes": 18384117,
+          "archiveExt": "zip",
+          "sha256": "ad93112d335ee687100c4c9f11bced16ca590377976b7fe7883882b9e797e472"
+        },
+        {
+          "version": "2.11.8",
+          "label": "Caddy 2.11.8",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.8/caddy_2.11.8_windows_amd64.zip",
+          "sizeBytes": 18387917,
+          "archiveExt": "zip",
+          "sha256": "eaf062366aeba9d782af7f70edb4b49097652be1af31e8141f9f2761aa25cb1f"
+        },
+        {
+          "version": "2.11.7",
+          "label": "Caddy 2.11.7",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.7/caddy_2.11.7_windows_amd64.zip",
+          "sizeBytes": 18479498,
+          "archiveExt": "zip",
+          "sha256": "0a1edc0b799512051c57071ce0e798d3f2cf67dc98171366f1d2b326072e3b06"
+        },
+        {
+          "version": "2.11.6",
+          "label": "Caddy 2.11.6",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.6/caddy_2.11.6_windows_amd64.zip",
+          "sizeBytes": 18451523,
+          "archiveExt": "zip",
+          "sha256": "07429393375227eb669e449764c5245eaac8fc69fc68b2f867717af794cc1153"
+        },
+        {
+          "version": "2.11.4",
+          "label": "Caddy 2.11.4",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.4/caddy_2.11.4_windows_amd64.zip",
+          "sizeBytes": 17559418,
+          "archiveExt": "zip",
+          "sha256": "1708333f79e274c7697285afe6d592ab39314e0b131e9ec6bea08ad27df62ebf"
+        },
+        {
+          "version": "2.11.3",
+          "label": "Caddy 2.11.3",
+          "url": "https://github.com/caddyserver/caddy/releases/download/v2.11.3/caddy_2.11.3_windows_amd64.zip",
+          "sizeBytes": 17489189,
+          "archiveExt": "zip",
+          "sha256": "94ba71226d30a07d8eca3f971e88222fafb13f8bc46f391ed01afd6780f9c030"
+        }
+      ]
+    },
+    {
+      "id": "apache",
+      "name": "Apache",
+      "versions": [
+        {
+          "version": "2.4.72",
+          "label": "Apache 2.4.72",
+          "url": "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip",
+          "sizeBytes": 14809387,
+          "archiveExt": "zip",
+          "sha256": "12940ba85884332b3cbf6c0e3b03dd74819087df6bc42032b4105b7d847c61a2"
+        }
+      ]
+    },
+    {
+      "id": "frankenphp",
+      "name": "FrankenPHP",
+      "versions": [
+        {
+          "version": "1.14.1",
+          "label": "FrankenPHP 1.14.1",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.14.1/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 63628854,
+          "archiveExt": "zip",
+          "sha256": "901cd47d25d8f8b8d6970f0745ca7aa476b42247cd231703aa10375d406ae1be"
+        },
+        {
+          "version": "1.14.0",
+          "label": "FrankenPHP 1.14.0",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.14.0/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 63599420,
+          "archiveExt": "zip",
+          "sha256": "12be6919ab48a48188b4047d81234ac9e64036a6ab58094999c7a6f6efb307e7"
+        },
+        {
+          "version": "1.13.6",
+          "label": "FrankenPHP 1.13.6",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.13.6/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 61121660,
+          "archiveExt": "zip",
+          "sha256": "076c319a28b37a428b9c757ffa11b98dfc6ede42ec064c61629d279a2a9e5ad9"
+        },
+        {
+          "version": "1.13.5",
+          "label": "FrankenPHP 1.13.5",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.13.5/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 60866630,
+          "archiveExt": "zip",
+          "sha256": "80ec80de9722e44341c476fe53bc8fad744866fa027f9a4c19bd4c0c554e3631"
+        },
+        {
+          "version": "1.13.4",
+          "label": "FrankenPHP 1.13.4",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.13.4/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 60433055,
+          "archiveExt": "zip",
+          "sha256": "22e92d1465437480ca3b6c0618a6f1d2377f7ecd5ae212ba705ed035478d72d1"
+        },
+        {
+          "version": "1.13.3",
+          "label": "FrankenPHP 1.13.3",
+          "url": "https://github.com/php/frankenphp/releases/download/v1.13.3/frankenphp-windows-x86_64.zip",
+          "sizeBytes": 60415937,
+          "archiveExt": "zip",
+          "sha256": "89b99aed53fbf8bfe718a816a987001d499bf92e2e1288e882285a8d940ba00e"
+        }
+      ]
+    },
+    {
+      "id": "php",
+      "name": "PHP",
+      "versions": [
+        {
+          "version": "8.6.0",
+          "label": "PHP 8.6.0",
+          "url": "https://windows.php.net/downloads/releases/php-8.6.0-Win32-vs18-x64.zip",
+          "sizeBytes": 39726247,
+          "archiveExt": "zip",
+          "sha256": "daf3639addc12197bfea7aff8797edc78939f5d8809e0cced49d899347c337b0"
+        },
+        {
+          "version": "8.5.13",
+          "label": "PHP 8.5.13",
+          "url": "https://windows.php.net/downloads/releases/php-8.5.13-Win32-vs17-x64.zip",
+          "sizeBytes": 36539776,
+          "archiveExt": "zip",
+          "sha256": "792fe1553895ee98f9bc3c9d50c539910f7d0066676a6523207ca91429d4d475"
+        },
+        {
+          "version": "8.4.28",
+          "label": "PHP 8.4.28",
+          "url": "https://windows.php.net/downloads/releases/php-8.4.28-Win32-vs17-x64.zip",
+          "sizeBytes": 35555433,
+          "archiveExt": "zip",
+          "sha256": "59ccaa095d0f0c3fbb9f7e2bfd86713ebac032d5783cc22bc8934e2285629999"
+        },
+        {
+          "version": "8.3.37",
+          "label": "PHP 8.3.37",
+          "url": "https://windows.php.net/downloads/releases/php-8.3.37-Win32-vs16-x64.zip",
+          "sizeBytes": 34336253,
+          "archiveExt": "zip",
+          "sha256": "07984bdcfd4391888954c2e73b1cf2c0d403cfa5fd8cb32ad60ddcd854c6b7de"
+        },
+        {
+          "version": "8.2.36",
+          "label": "PHP 8.2.36",
+          "url": "https://windows.php.net/downloads/releases/php-8.2.36-Win32-vs16-x64.zip",
+          "sizeBytes": 33897652,
+          "archiveExt": "zip",
+          "sha256": "324a5d297a82e2d8f3748c8a30b61247cb70fa1fc54927f6ccb5d9272ee437f7"
+        }
+      ]
+    },
+    {
+      "id": "mysql",
+      "name": "MySQL",
+      "versions": [
+        {
+          "version": "9.7.4",
+          "label": "MySQL 9.7.4",
+          "url": "https://dev.mysql.com/get/Downloads/MySQL-9.7/mysql-9.7.4-winx64.zip",
+          "sizeBytes": 344052123,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "8.4.13",
+          "label": "MySQL 8.4.13",
+          "url": "https://dev.mysql.com/get/Downloads/MySQL-8.4/mysql-8.4.13-winx64.zip",
+          "sizeBytes": 281154912,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "8.4.7",
+          "label": "MySQL 8.4.7",
+          "url": "https://dev.mysql.com/get/Downloads/MySQL-8.4/mysql-8.4.7-winx64.zip",
+          "sizeBytes": 260872794,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "26.10.0",
+          "label": "MySQL 26.10.0",
+          "url": "https://dev.mysql.com/get/Downloads/MySQL-26.1/mysql-26.10.0-winx64.zip",
+          "sizeBytes": 384367870,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "8.0.46",
+          "label": "MySQL 8.0.46",
+          "url": "https://dev.mysql.com/get/Downloads/MySQL-8.0/mysql-8.0.46-winx64.zip",
+          "sizeBytes": 248009349,
+          "archiveExt": "zip"
+        }
+      ]
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "versions": [
+        {
+          "version": "19.0",
+          "label": "PostgreSQL 19.0",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-19.0-3-windows-x64-binaries.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "07acccb9605c7a2debb32b3e4067334a8b5d34247f1e0028da29c20cb3c0fa42"
+        },
+        {
+          "version": "18.7",
+          "label": "PostgreSQL 18.7",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-18.7-3-windows-x64-binaries.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "94467cc84fef454fd38706fe22596065bf3deab6e45e3514e8aeae5111db6523"
+        },
+        {
+          "version": "17.12",
+          "label": "PostgreSQL 17.12",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-17.12-3-windows-x64-binaries.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "6ae2465747d38647b156ad2465b16a3e463e88e4b22bd8e154333144c7b04ef4"
+        },
+        {
+          "version": "16.16",
+          "label": "PostgreSQL 16.16",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-16.16-3-windows-x64-binaries.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "aef2668e9caf7cb7106335b57b098cb400afe9796912a28f9404de0f5d075ac1"
+        },
+        {
+          "version": "15.20",
+          "label": "PostgreSQL 15.20",
+          "url": "https://get.enterprisedb.com/postgresql/postgresql-15.20-3-windows-x64-binaries.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "04c3757b432f655ca6d05c0c14bedaeb323b6fccfedc41c0f4ae7ad4e61e5c05"
+        }
+      ]
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "versions": [
+        {
+          "version": "9.0.4",
+          "label": "MongoDB 9.0.4",
+          "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-9.0.4.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "1e6234c8c33e75de3659a7e1104cb12f1cb68ae41cba60b625537c1ed9256d43"
+        },
+        {
+          "version": "8.3.16",
+          "label": "MongoDB 8.3.16",
+          "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.3.16.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "7ab28c7d6c574eba23b38eaf98236e0cbd9cfd093020a8f6feb8954a0850bfe2"
+        },
+        {
+          "version": "8.2.12",
+          "label": "MongoDB 8.2.12",
+          "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.2.12.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "a45fca0ea0ff5dd8ab00bc10b103df33177cb519839e05f36dfe841a84cd21cd"
+        },
+        {
+          "version": "8.0.38",
+          "label": "MongoDB 8.0.38",
+          "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.38.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "85147ae32f9bb9a2e5a0a3875b0ffcc4423ab7a49bc4f75cb4bbc9811883d3de"
+        },
+        {
+          "version": "7.0.28",
+          "label": "MongoDB 7.0.28",
+          "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.28.zip",
+          "sizeBytes": null,
+          "archiveExt": "zip",
+          "sha256": "79cd124714a0003f1d6109825bf5769a901ec03578bedd7845aede42da2801e0"
+        }
+      ]
+    },
+    {
+      "id": "redis",
+      "name": "Redis",
+      "versions": [
+        {
+          "version": "8.12.2",
+          "label": "Redis 8.12.2",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.2/Redis-8.12.2-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 22483572,
+          "archiveExt": "zip",
+          "sha256": "c496bffc8a32a75242888f9c184dc214c41bfc38ccdfa18020837295af59230a"
+        },
+        {
+          "version": "8.12.1",
+          "label": "Redis 8.12.1",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.1/Redis-8.12.1-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 22483794,
+          "archiveExt": "zip",
+          "sha256": "457bb54cf19864abe26e525bbe77c52b277d7fa0642ab562f202f6b1ff311b59"
+        },
+        {
+          "version": "8.12.0",
+          "label": "Redis 8.12.0",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.12.0/Redis-8.12.0-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 22425194,
+          "archiveExt": "zip",
+          "sha256": "a93aa37717c65e4b801758dbb430c70c9fec4ab0bdb4878163d844aeb11eb2c7"
+        },
+        {
+          "version": "8.10.3",
+          "label": "Redis 8.10.3",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.10.3/Redis-8.10.3-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 20447009,
+          "archiveExt": "zip",
+          "sha256": "fcfca988bee40378ceb8fbf6f44f0bb5d9ec131bd2599274513e710ca843d659"
+        },
+        {
+          "version": "8.10.2",
+          "label": "Redis 8.10.2",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.10.2/Redis-8.10.2-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 20347510,
+          "archiveExt": "zip",
+          "sha256": "aa43edcf35773607a29d3d5a9f6fd6825d2c8177e6e83ca91f91866a9329da27"
+        },
+        {
+          "version": "8.8.3",
+          "label": "Redis 8.8.3",
+          "url": "https://github.com/redis-windows/redis-windows/releases/download/8.8.3/Redis-8.8.3-Windows-x64-msys2-with-Service.zip",
+          "sizeBytes": 20028560,
+          "archiveExt": "zip",
+          "sha256": "0f842daffb25797ad8717a19bc47d35fb04a3a94fe547e6fac8c17eed3db57fb"
+        }
+      ]
+    },
+    {
+      "id": "memcached",
+      "name": "Memcached",
+      "versions": [
+        {
+          "version": "1.6.46",
+          "label": "Memcached 1.6.46",
+          "url": "https://www.memcached.org/files/memcached-1.6.46.tar.gz",
+          "sizeBytes": 1279442,
+          "archiveExt": "tar.gz",
+          "sha256": "a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e"
+        },
+        {
+          "version": "1.6.45",
+          "label": "Memcached 1.6.45",
+          "url": "https://www.memcached.org/files/memcached-1.6.45.tar.gz",
+          "sizeBytes": 1272659,
+          "archiveExt": "tar.gz",
+          "sha256": "d362c64e6d8d5287153501eabf7c85b4a761432fbf53f5d7b085d0bb1653c1dd"
+        },
+        {
+          "version": "1.6.38",
+          "label": "Memcached 1.6.38",
+          "url": "https://www.memcached.org/files/memcached-1.6.38.tar.gz",
+          "sizeBytes": 1282099,
+          "archiveExt": "tar.gz",
+          "sha256": "334d792294e37738796b5b03375c47bb6db283b1152e2ea4ccb720152dd17c66"
+        },
+        {
+          "version": "1.6.34",
+          "label": "Memcached 1.6.34",
+          "url": "https://www.memcached.org/files/memcached-1.6.34.tar.gz",
+          "sizeBytes": 1253876,
+          "archiveExt": "tar.gz",
+          "sha256": "0d5380e2e0a5b4fcef1d89a368a11c4f06686c6017c1fff778b3b4578f0674ec"
+        },
+        {
+          "version": "1.6.31",
+          "label": "Memcached 1.6.31",
+          "url": "https://www.memcached.org/files/memcached-1.6.31.tar.gz",
+          "sizeBytes": 1216497,
+          "archiveExt": "tar.gz",
+          "sha256": "20d8d339b8fb1f6c79cee20559dc6ffb5dfee84db9e589f4eb214f6d2c873ef5"
+        }
+      ]
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "versions": [
+        {
+          "version": "1.60.0",
+          "label": "Meilisearch 1.60.0",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.60.0/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 355040256,
+          "archiveExt": "exe",
+          "sha256": "8e7f43f1f11e007425c2d76ae45606919d934f2b2db7e1bc9cbc6abacacdaf4c"
+        },
+        {
+          "version": "1.59.0",
+          "label": "Meilisearch 1.59.0",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.59.0/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 355030016,
+          "archiveExt": "exe",
+          "sha256": "7a915ad944e21186060c01c496104776bbdcef7985b7b16e1121cb5b29f4493c"
+        },
+        {
+          "version": "1.58.0",
+          "label": "Meilisearch 1.58.0",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.58.0/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 354990592,
+          "archiveExt": "exe",
+          "sha256": "f0b26c615662d708ae89e9f58e10aa4ddb58c3226838dd2ea60fc14f98c9c364"
+        },
+        {
+          "version": "1.57.0",
+          "label": "Meilisearch 1.57.0",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.57.0/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 354713088,
+          "archiveExt": "exe",
+          "sha256": "c3472c35ac1b93b084bb0f6a957c58b9863a260e6ba7c664e3f4cb7d01c93bb5"
+        },
+        {
+          "version": "1.56.2",
+          "label": "Meilisearch 1.56.2",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.56.2/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 354613760,
+          "archiveExt": "exe",
+          "sha256": "12ded02bc3ae51f477db1c769253739f2e415660d6f0ac736df84a300d7a1b13"
+        },
+        {
+          "version": "1.56.1",
+          "label": "Meilisearch 1.56.1",
+          "url": "https://github.com/meilisearch/meilisearch/releases/download/v1.56.1/meilisearch-enterprise-windows-amd64.exe",
+          "sizeBytes": 354613760,
+          "archiveExt": "exe",
+          "sha256": "8887e7268ab8cfd5e2b619a173433c1c10807468012ec110c459a2511df5c554"
+        }
+      ]
+    },
+    {
+      "id": "nodejs",
+      "name": "Node.js",
+      "versions": [
+        {
+          "version": "26.15.0",
+          "label": "Node.js 26.15.0",
+          "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip",
+          "sizeBytes": 41178511,
+          "archiveExt": "zip",
+          "sha256": "879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53"
+        },
+        {
+          "version": "26.14.0",
+          "label": "Node.js 26.14.0",
+          "url": "https://nodejs.org/dist/v26.14.0/node-v26.14.0-win-x64.zip",
+          "sizeBytes": 41097160,
+          "archiveExt": "zip",
+          "sha256": "3a86e25cddbf8d669289f91130c59ba6b0d4a0f4726a5a1d85f26ea50806920c"
+        },
+        {
+          "version": "26.13.1",
+          "label": "Node.js 26.13.1",
+          "url": "https://nodejs.org/dist/v26.13.1/node-v26.13.1-win-x64.zip",
+          "sizeBytes": 41166246,
+          "archiveExt": "zip",
+          "sha256": "e2edda75bfb089654705cf65a13b58933bfd5f57148e8ebda916f58a2474f1f7"
+        },
+        {
+          "version": "26.13.0",
+          "label": "Node.js 26.13.0",
+          "url": "https://nodejs.org/dist/v26.13.0/node-v26.13.0-win-x64.zip",
+          "sizeBytes": 41157375,
+          "archiveExt": "zip",
+          "sha256": "dcc60d59a0746999f99064a01c020445d54d84228c691cdbf25b49ac3b59150a"
+        },
+        {
+          "version": "26.12.1",
+          "label": "Node.js 26.12.1",
+          "url": "https://nodejs.org/dist/v26.12.1/node-v26.12.1-win-x64.zip",
+          "sizeBytes": 41901456,
+          "archiveExt": "zip",
+          "sha256": "b3efd5c70cba3308ed46e7e699a9b8aac075bbc6b027fcb39c84c31acc25e2b4"
+        },
+        {
+          "version": "26.12.0",
+          "label": "Node.js 26.12.0",
+          "url": "https://nodejs.org/dist/v26.12.0/node-v26.12.0-win-x64.zip",
+          "sizeBytes": 41895610,
+          "archiveExt": "zip",
+          "sha256": "50efaf01a08c520b4bbe499c09a8c5a5c370002c419c0d9da2c6815d3066a453"
+        },
+        {
+          "version": "26.11.1",
+          "label": "Node.js 26.11.1",
+          "url": "https://nodejs.org/dist/v26.11.1/node-v26.11.1-win-x64.zip",
+          "sizeBytes": 41809787,
+          "archiveExt": "zip",
+          "sha256": "97f36a8a9684ff0d3e35758b4610fef5b628a5880e96f2ccc11240e5daf9934e"
+        },
+        {
+          "version": "26.11.0",
+          "label": "Node.js 26.11.0",
+          "url": "https://nodejs.org/dist/v26.11.0/node-v26.11.0-win-x64.zip",
+          "sizeBytes": 41809840,
+          "archiveExt": "zip",
+          "sha256": "d8a6a09949bc9d0535088d3e4859a5f833fe47d3cdff63edb5e0f483196c830d"
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "versions": [
+        {
+          "version": "3.15.3",
+          "label": "Python 3.15.3",
+          "url": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-embed-amd64.zip",
+          "sizeBytes": 13724207,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "3.14.11",
+          "label": "Python 3.14.11",
+          "url": "https://www.python.org/ftp/python/3.14.11/python-3.14.11-embed-amd64.zip",
+          "sizeBytes": 12663205,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "3.13.17",
+          "label": "Python 3.13.17",
+          "url": "https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip",
+          "sizeBytes": 11441267,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "3.12.10",
+          "label": "Python 3.12.10",
+          "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-embed-amd64.zip",
+          "sizeBytes": 11133606,
+          "archiveExt": "zip"
+        },
+        {
+          "version": "3.11.9",
+          "label": "Python 3.11.9",
+          "url": "https://www.python.org/ftp/python/3.11.9/python-3.11.9-embed-amd64.zip",
+          "sizeBytes": 11249023,
+          "archiveExt": "zip"
+        }
+      ]
+    },
+    {
+      "id": "go",
+      "name": "Go",
+      "versions": [
+        {
+          "version": "1.27.5",
+          "label": "Go 1.27.5",
+          "url": "https://go.dev/dl/go1.27.5.windows-amd64.zip",
+          "sizeBytes": 79174232,
+          "archiveExt": "zip",
+          "sha256": "d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847"
+        },
+        {
+          "version": "1.27.4",
+          "label": "Go 1.27.4",
+          "url": "https://go.dev/dl/go1.27.4.windows-amd64.zip",
+          "sizeBytes": 79077744,
+          "archiveExt": "zip",
+          "sha256": "178ab98950ac69ab25069307dc6ade79f3816e414cce95b4da166a115cde1e7e"
+        },
+        {
+          "version": "1.27.3",
+          "label": "Go 1.27.3",
+          "url": "https://go.dev/dl/go1.27.3.windows-amd64.zip",
+          "sizeBytes": 79010309,
+          "archiveExt": "zip",
+          "sha256": "f26081f438319757f8a1b46d7d0b2c5ec7583d4038e485e0aa725cfde7885fff"
+        },
+        {
+          "version": "1.27.2",
+          "label": "Go 1.27.2",
+          "url": "https://go.dev/dl/go1.27.2.windows-amd64.zip",
+          "sizeBytes": 79008081,
+          "archiveExt": "zip",
+          "sha256": "1314008898bd40df77af4b014f777f08873dbdfbcd3d92308728ee03304fe04f"
+        },
+        {
+          "version": "1.27.1",
+          "label": "Go 1.27.1",
+          "url": "https://go.dev/dl/go1.27.1.windows-amd64.zip",
+          "sizeBytes": 78931360,
+          "archiveExt": "zip",
+          "sha256": "a3911b5e0e1b1053f25ed0675f4c1c6aad1e2bfcf253df2b9be4caabd2edd95d"
+        }
+      ]
+    },
+    {
+      "id": "bun",
+      "name": "Bun",
+      "versions": [
+        {
+          "version": "1.4.5",
+          "label": "Bun 1.4.5",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64.zip",
+          "sizeBytes": 54437990,
+          "archiveExt": "zip",
+          "sha256": "815ab45ec7f549abf87e6869584b506eab088e24225683957b7e150b47d6de30"
+        },
+        {
+          "version": "1.4.4",
+          "label": "Bun 1.4.4",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.4/bun-windows-x64.zip",
+          "sizeBytes": 54731706,
+          "archiveExt": "zip",
+          "sha256": "cd2c0fccc78f3ede1f50ca827a15f063eda13d4d150a3d0674f4f6e323d864a5"
+        },
+        {
+          "version": "1.4.3",
+          "label": "Bun 1.4.3",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.3/bun-windows-x64.zip",
+          "sizeBytes": 44639930,
+          "archiveExt": "zip",
+          "sha256": "0bf84e808552beea67bf1202a287a35c6c825d837b287b3f8e9dd513dba35d3d"
+        },
+        {
+          "version": "1.4.2",
+          "label": "Bun 1.4.2",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.2/bun-windows-x64.zip",
+          "sizeBytes": 39807510,
+          "archiveExt": "zip",
+          "sha256": "ce4c17497b2f29712a99d3d53f028de28cd42e3bacb8589599e7f000e49b6405"
+        },
+        {
+          "version": "1.4.1",
+          "label": "Bun 1.4.1",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.1/bun-windows-x64.zip",
+          "sizeBytes": 39811807,
+          "archiveExt": "zip",
+          "sha256": "52b1f3028b01f43d37fefdf669d034a1ee2e0d96c56bb13c393bdaf169b1af84"
+        },
+        {
+          "version": "1.4.0",
+          "label": "Bun 1.4.0",
+          "url": "https://github.com/oven-sh/bun/releases/download/bun-v1.4.0/bun-windows-x64.zip",
+          "sizeBytes": 40060247,
+          "archiveExt": "zip",
+          "sha256": "e6f093d39da486b20262ca8cdd5ed6a9e8bc9c2f275b78e6d3a0c5b28cc95901"
+        }
+      ]
+    },
+    {
+      "id": "deno",
+      "name": "Deno",
+      "versions": [
+        {
+          "version": "2.9.9",
+          "label": "Deno 2.9.9",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 44360302,
+          "archiveExt": "zip",
+          "sha256": "efdeb5d780faba02b4af2dddaaae6b360c188f97f0e43774df56e0240b7aeade"
+        },
+        {
+          "version": "2.9.8",
+          "label": "Deno 2.9.8",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 42917472,
+          "archiveExt": "zip",
+          "sha256": "cba84b26e0df5ae7f74fc66b86a95b866872a86292ebd84fa1e959927edd93bf"
+        },
+        {
+          "version": "2.9.7",
+          "label": "Deno 2.9.7",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.7/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 42630221,
+          "archiveExt": "zip",
+          "sha256": "a0c3101b4158d1dfb7d6a78a7bf0f3de80c96bb423c152beec8beb22786f2238"
+        },
+        {
+          "version": "2.9.6",
+          "label": "Deno 2.9.6",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.6/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 42601047,
+          "archiveExt": "zip",
+          "sha256": "15e5300b0ba3c3695a7621d90160a746ec9e710228cee639afa9d580f6e3cd11"
+        },
+        {
+          "version": "2.9.5",
+          "label": "Deno 2.9.5",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.5/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 42691248,
+          "archiveExt": "zip",
+          "sha256": "171efab55ac6b9881fd53ee4c20f8bf3bb1340ffc618483746909014db12216a"
+        },
+        {
+          "version": "2.9.4",
+          "label": "Deno 2.9.4",
+          "url": "https://github.com/denoland/deno/releases/download/v2.9.4/deno-x86_64-pc-windows-msvc.zip",
+          "sizeBytes": 42599274,
+          "archiveExt": "zip",
+          "sha256": "68ed08b05c56cf887e9aa509947dc3f468f7e12f47a13e5c1abd51d46d1453ef"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "versions": [
+        {
+          "version": "1.100.1",
+          "label": "Rust 1.100.1",
+          "url": "https://static.rust-lang.org/dist/2026-11-27/rust-1.100.1-x86_64-pc-windows-msvc.tar.gz",
+          "sizeBytes": 424187200,
+          "archiveExt": "tar.gz",
+          "sha256": "2be1ade78ae86ea4903d6b1cc6171f093a62558092af2eff63391a15865e9928"
+        },
+        {
+          "version": "1.100.0",
+          "label": "Rust 1.100.0",
+          "url": "https://static.rust-lang.org/dist/2026-11-12/rust-1.100.0-x86_64-pc-windows-msvc.tar.gz",
+          "sizeBytes": 424064619,
+          "archiveExt": "tar.gz",
+          "sha256": "69ec14d201fbbe8b120d98419b533576ba39cc1b827fbe26c06f401203e34397"
+        },
+        {
+          "version": "1.99.1",
+          "label": "Rust 1.99.1",
+          "url": "https://static.rust-lang.org/dist/2026-10-15/rust-1.99.1-x86_64-pc-windows-msvc.tar.gz",
+          "sizeBytes": 419852374,
+          "archiveExt": "tar.gz",
+          "sha256": "538241bf547d40c072b859672ba7d70717365b25a111f680aeba3bbcfb6c8ee6"
+        },
+        {
+          "version": "1.99.0",
+          "label": "Rust 1.99.0",
+          "url": "https://static.rust-lang.org/dist/2026-10-01/rust-1.99.0-x86_64-pc-windows-msvc.tar.gz",
+          "sizeBytes": 419902959,
+          "archiveExt": "tar.gz",
+          "sha256": "d8c21157e70d86c6e861d57d9c191a79f47b940b4fcd48c29440b2f4a3c8aa51"
+        },
+        {
+          "version": "1.98.1",
+          "label": "Rust 1.98.1",
+          "url": "https://static.rust-lang.org/dist/2026-09-03/rust-1.98.1-x86_64-pc-windows-msvc.tar.gz",
+          "sizeBytes": 402828439,
+          "archiveExt": "tar.gz",
+          "sha256": "b968b7969fa4f4e061d2246de655aa0b310c4f31faceb91f1be7baa12ab6c333"
+        }
+      ]
+    },
+    {
+      "id": "mailpit",
+      "name": "Mailpit",
+      "versions": [
+        {
+          "version": "1.34.1",
+          "label": "Mailpit 1.34.1",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.34.1/mailpit-windows-amd64.zip",
+          "sizeBytes": 11348991,
+          "archiveExt": "zip",
+          "sha256": "6a562cb4d37d5806fa024e0614de7513e0b132934d47bd9b249bed1ff31eced3"
+        },
+        {
+          "version": "1.34.0",
+          "label": "Mailpit 1.34.0",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.34.0/mailpit-windows-amd64.zip",
+          "sizeBytes": 11288840,
+          "archiveExt": "zip",
+          "sha256": "8f080d41374bf22686606374a0a483c8563c1bf29ae078179792392ff8c911d7"
+        },
+        {
+          "version": "1.33.1",
+          "label": "Mailpit 1.33.1",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.33.1/mailpit-windows-amd64.zip",
+          "sizeBytes": 11186131,
+          "archiveExt": "zip",
+          "sha256": "0bcf8f1e7c21005b30c206064ff2f37dac602ef66774e558379d326f5673d652"
+        },
+        {
+          "version": "1.33.0",
+          "label": "Mailpit 1.33.0",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.33.0/mailpit-windows-amd64.zip",
+          "sizeBytes": 11134450,
+          "archiveExt": "zip",
+          "sha256": "47122dd828ff80dcaef62b2952c478b178afadadf066c990489608e537121bfd"
+        },
+        {
+          "version": "1.32.0",
+          "label": "Mailpit 1.32.0",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.32.0/mailpit-windows-amd64.zip",
+          "sizeBytes": 10632291,
+          "archiveExt": "zip",
+          "sha256": "16915767a6c95dca569336e8f561f91cf355e9a33c57b91deedcc10a4bba7fd4"
+        },
+        {
+          "version": "1.31.6",
+          "label": "Mailpit 1.31.6",
+          "url": "https://github.com/axllent/mailpit/releases/download/v1.31.6/mailpit-windows-amd64.zip",
+          "sizeBytes": 10640632,
+          "archiveExt": "zip",
+          "sha256": "5d5ad094bfb3bac9004f9d1105d2335fea9f8952c09951df73ae0a280e34d3b1"
+        }
+      ]
+    },
+    {
+      "id": "minio",
+      "name": "MinIO",
+      "versions": [
+        {
+          "version": "RELEASE.2025-09-07T16-13-09Z",
+          "label": "MinIO RELEASE.2025-09-07T16-13-09Z",
+          "url": "https://github.com/minio/minio/releases/download/RELEASE.2025-09-07T16-13-09Z/minio.windows-amd64.RELEASE.2025-09-07T16-13-09Z.exe",
+          "sizeBytes": 113115136,
+          "archiveExt": "exe",
+          "sha256": "af709e6ba68488404e85acdd22a3030d0f5e56a108d4b27d744f18ceb50861b4"
+        },
+        {
+          "version": "RELEASE.2025-07-23T15-54-02Z",
+          "label": "MinIO RELEASE.2025-07-23T15-54-02Z",
+          "url": "https://github.com/minio/minio/releases/download/RELEASE.2025-07-23T15-54-02Z/minio.windows-amd64.RELEASE.2025-07-23T15-54-02Z.exe",
+          "sizeBytes": 112905216,
+          "archiveExt": "exe",
+          "sha256": "4c7c7b6e52638fbe25997a5e4dbb735c44537397ccc7c503c1cb0d02bb61b517"
+        },
+        {
+          "version": "RELEASE.2025-07-18T21-56-31Z",
+          "label": "MinIO RELEASE.2025-07-18T21-56-31Z",
+          "url": "https://github.com/minio/minio/releases/download/RELEASE.2025-07-18T21-56-31Z/minio.windows-amd64.RELEASE.2025-07-18T21-56-31Z.exe",
+          "sizeBytes": 112904704,
+          "archiveExt": "exe",
+          "sha256": "a01888c3d8109558220c8391bebe771df1a89f60d2a4e5c4ff40d621ddb98930"
+        },
+        {
+          "version": "RELEASE.2025-06-13T11-33-47Z",
+          "label": "MinIO RELEASE.2025-06-13T11-33-47Z",
+          "url": "https://github.com/minio/minio/releases/download/RELEASE.2025-06-13T11-33-47Z/minio.windows-amd64.RELEASE.2025-06-13T11-33-47Z.exe",
+          "sizeBytes": 112886272,
+          "archiveExt": "exe",
+          "sha256": "ef7f328339d931adbc9c06155bce92102b12be455c63f38235b7af86db4d0163"
+        },
+        {
+          "version": "RELEASE.2025-05-24T17-08-30Z",
+          "label": "MinIO RELEASE.2025-05-24T17-08-30Z",
+          "url": "https://github.com/minio/minio/releases/download/RELEASE.2025-05-24T17-08-30Z/minio.windows-amd64.RELEASE.2025-05-24T17-08-30Z.exe",
+          "sizeBytes": 112882176,
+          "archiveExt": "exe",
+          "sha256": "4185a3066263677175ec986bccc25e2efe314791b7b6ed7c0713a2449c19d713"
+        }
+      ]
+    },
+    {
+      "id": "mercure",
+      "name": "Mercure",
+      "versions": [
+        {
+          "version": "1.1.8",
+          "label": "Mercure 1.1.8",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.8/mercure_Windows_x86_64.zip",
+          "sizeBytes": 38117258,
+          "archiveExt": "zip",
+          "sha256": "3013c36200ed66f4aed0f8ce1248128283d72df701245ed4e875e977698950d3"
+        },
+        {
+          "version": "1.1.7",
+          "label": "Mercure 1.1.7",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.7/mercure_Windows_x86_64.zip",
+          "sizeBytes": 37698787,
+          "archiveExt": "zip",
+          "sha256": "8eac9dae8438aff15115d56b7c4bd4218a2756020fedaf35c40951e85485145f"
+        },
+        {
+          "version": "1.1.6",
+          "label": "Mercure 1.1.6",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.6/mercure_Windows_x86_64.zip",
+          "sizeBytes": 37635097,
+          "archiveExt": "zip",
+          "sha256": "e01f4eabc9799abc7e2466519e56227063ffb0c9ef51a7bf836f1cd90d18b5c8"
+        },
+        {
+          "version": "1.1.5",
+          "label": "Mercure 1.1.5",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.5/mercure_Windows_x86_64.zip",
+          "sizeBytes": 36826123,
+          "archiveExt": "zip",
+          "sha256": "78c2648e41014fd7538c1d461ff000557c9fb7741a893fe9127d351ad7289d88"
+        },
+        {
+          "version": "1.1.4",
+          "label": "Mercure 1.1.4",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.4/mercure_Windows_x86_64.zip",
+          "sizeBytes": 37027904,
+          "archiveExt": "zip",
+          "sha256": "aa587c9c4c56b6fca31c503aafafb53395c9dff487e0cdf2beb5224f5988e5b0"
+        },
+        {
+          "version": "1.1.2",
+          "label": "Mercure 1.1.2",
+          "url": "https://github.com/dunglas/mercure/releases/download/v1.1.2/mercure_Windows_x86_64.zip",
+          "sizeBytes": 36976956,
+          "archiveExt": "zip",
+          "sha256": "0d8976aa87a5665243b30f4062fa3d7d776af3a1333a083096f595cb33d810c8"
+        }
+      ]
+    },
+    {
+      "id": "rustfs",
+      "name": "RustFS",
+      "versions": [
+        {
+          "version": "1.0.7",
+          "label": "RustFS 1.0.7",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.7/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 121635959,
+          "archiveExt": "zip",
+          "sha256": "d8f58a799836d964bd16440a042028d870130288b7c0c0924471983027d8dce8"
+        },
+        {
+          "version": "1.0.6",
+          "label": "RustFS 1.0.6",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.6/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 118469926,
+          "archiveExt": "zip",
+          "sha256": "d718157c08ffcbc32e667176f941d6d36b37c7d73335b9f82d4d30a2d5ea5393"
+        },
+        {
+          "version": "1.0.5",
+          "label": "RustFS 1.0.5",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.5/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 117223006,
+          "archiveExt": "zip",
+          "sha256": "4df180336d9774ab63eeb86b99935e697967018962bbba876e67f2932fd05dff"
+        },
+        {
+          "version": "1.0.4",
+          "label": "RustFS 1.0.4",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.4/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 110271038,
+          "archiveExt": "zip",
+          "sha256": "2e3af0b187dd70435dfdefe5f61aae7eede5a21fc9a2a2f07e289f727adbcfa6"
+        },
+        {
+          "version": "1.0.3",
+          "label": "RustFS 1.0.3",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.3/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 110212735,
+          "archiveExt": "zip",
+          "sha256": "c72e573b8dbadd1b294d76b46a33ff296afde01a52c3c321da579e74edf5ed32"
+        },
+        {
+          "version": "1.0.2",
+          "label": "RustFS 1.0.2",
+          "url": "https://github.com/rustfs/rustfs/releases/download/1.0.2/rustfs-windows-x86_64-latest.zip",
+          "sizeBytes": 110217680,
+          "archiveExt": "zip",
+          "sha256": "d0da79da0f81037d938f3c967a90a639822b444a189bc9d2afd6144585859933"
+        }
+      ]
+    }
+  ]
+}

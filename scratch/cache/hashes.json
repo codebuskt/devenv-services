@@ -1,0 +1,78 @@
+{
+  "https://windows.php.net/downloads/releases/php-8.0.30-Win32-vs16-x64.zip": {
+    "sha256": "8697972b5f704885e3444422ede2b5c25d025f614ea96dc67de74dc582471562",
+    "size": 26877638
+  },
+  "https://windows.php.net/downloads/releases/php-8.1.34-Win32-vs16-x64.zip": {
+    "sha256": "8e17e0804fe48d3a032c9bef16f0f922996e0b1b237061b7ce94485394db5d1b",
+    "size": 30928744
+  },
+  "https://windows.php.net/downloads/releases/php-8.2.36-Win32-vs16-x64.zip": {
+    "sha256": "324a5d297a82e2d8f3748c8a30b61247cb70fa1fc54927f6ccb5d9272ee437f7",
+    "size": 33897652
+  },
+  "https://windows.php.net/downloads/releases/php-8.3.37-Win32-vs16-x64.zip": {
+    "sha256": "07984bdcfd4391888954c2e73b1cf2c0d403cfa5fd8cb32ad60ddcd854c6b7de",
+    "size": 34336253
+  },
+  "https://windows.php.net/downloads/releases/php-8.4.28-Win32-vs17-x64.zip": {
+    "sha256": "59ccaa095d0f0c3fbb9f7e2bfd86713ebac032d5783cc22bc8934e2285629999",
+    "size": 35555433
+  },
+  "https://nginx.org/download/nginx-1.31.11.zip": {
+    "sha256": "1913c83d49159b2624106da6337095d34d835056ce585b91dd3aa76178f16538",
+    "size": 2798452
+  },
+  "https://nginx.org/download/nginx-1.30.9.zip": {
+    "sha256": "db2abd0f1a9fcee92a07ecaeb929a721fe40efe1171ea8cecb3317297791559a",
+    "size": 2777101
+  },
+  "https://nginx.org/download/nginx-1.28.3.zip": {
+    "sha256": "aad7bf75d669ece7671688bfdf35f1093d6a30d2e62469405f4d55d8d82d5fd3",
+    "size": 2743427
+  },
+  "https://nginx.org/download/nginx-1.26.3.zip": {
+    "sha256": "39ca13277b361910f9e463a7e958e11566f7ede8a6f0df08a21b659ca92f3662",
+    "size": 2095246
+  },
+  "https://nginx.org/download/nginx-1.24.0.zip": {
+    "sha256": "69a36bfd2a61d7a736fafd392708bd0fb6cf15d741f8028fe6d8bb5ebd670eb9",
+    "size": 1759722
+  },
+  "https://www.apachelounge.com/download/2.4.72.zip": {
+    "sha256": "c7b7d9361862e57c1919ecd07e26e3491c667c16fe53a29d775ebec5a30b0d16",
+    "size": 2451
+  },
+  "https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.72-261209-Win64-VS18.zip": {
+    "sha256": "12940ba85884332b3cbf6c0e3b03dd74819087df6bc42032b4105b7d847c61a2",
+    "size": 14809387
+  },
+  "https://windows.php.net/downloads/releases/php-8.6.0-Win32-vs18-x64.zip": {
+    "sha256": "daf3639addc12197bfea7aff8797edc78939f5d8809e0cced49d899347c337b0",
+    "size": 39726247
+  },
+  "https://windows.php.net/downloads/releases/php-8.5.13-Win32-vs17-x64.zip": {
+    "sha256": "792fe1553895ee98f9bc3c9d50c539910f7d0066676a6523207ca91429d4d475",
+    "size": 36539776
+  },
+  "https://www.memcached.org/files/memcached-1.6.46.tar.gz": {
+    "sha256": "a2a91689bfef6b773d7c7d4ddeaf9ceaf6b765e496fe62126db04c5251d0c33e",
+    "size": 1279442
+  },
+  "https://www.memcached.org/files/memcached-1.6.45.tar.gz": {
+    "sha256": "d362c64e6d8d5287153501eabf7c85b4a761432fbf53f5d7b085d0bb1653c1dd",
+    "size": 1272659
+  },
+  "https://www.memcached.org/files/memcached-1.6.38.tar.gz": {
+    "sha256": "334d792294e37738796b5b03375c47bb6db283b1152e2ea4ccb720152dd17c66",
+    "size": 1282099
+  },
+  "https://www.memcached.org/files/memcached-1.6.34.tar.gz": {
+    "sha256": "0d5380e2e0a5b4fcef1d89a368a11c4f06686c6017c1fff778b3b4578f0674ec",
+    "size": 1253876
+  },
+  "https://www.memcached.org/files/memcached-1.6.31.tar.gz": {
+    "sha256": "20d8d339b8fb1f6c79cee20559dc6ffb5dfee84db9e589f4eb214f6d2c873ef5",
+    "size": 1216497
+  }
+}
